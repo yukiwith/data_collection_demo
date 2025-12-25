@@ -1,0 +1,324 @@
+qdp-product:
+  productCode:
+    - 产品代号
+  productName:
+    - 产品名称
+  productIndex:
+    - 产品编号
+  workState:
+    - 工况
+  testItem:
+    - 测试项目
+  testData:
+    - 实测值
+    - 产品实测值
+  successMax:
+    - 成功数据上包络
+  successMin:
+    - 成功数据下包络
+  resultState:
+    - 包络结论
+  changeType:
+    - 离单/改单
+  changeContent:
+    - 主要内容
+  excuteState:
+    - 产品落实情况
+  checkPerson:
+    - 复查人
+  remark:
+    - 备注
+  materialNameDesign:
+    - 材料名称(设计要求)
+  materialModelDesign:
+    - 型号规格(设计要求)
+  materialNameActual:
+    - 材料名称(实发情况)
+  materialModelActual:
+    - 型号规格(实发情况)
+  replaceMaterialName:
+    - 代用材料(器材)名称
+  replaceReason:
+    - 代用原因
+  replacePaihao:
+    - 代用牌号
+  approver:
+    - 批准人
+  hfAmount:
+    - 焊缝数量
+  excuteStandard:
+    - 执行标准
+  xCheckState:
+    - x射线底片检查确认情况
+  qxccHanddle:
+    - 对缺陷超差的处理
+  uncheckPart:
+    - 未能检查部位
+  pzsy:
+    - 旁证试验
+  hfCode:
+    - 焊缝编号
+  hfType:
+    - 焊缝种类
+  sxjcbgCode:
+    - 射线检测报告编号
+  llValue:
+    - 漏率指值
+  llActual:
+    - 漏率实测值
+  llCheckCode:
+    - 检漏试验报告编号
+  bhState:
+    - 补焊情况
+  gxCode:
+    - 工序/工步号
+  connectSite:
+    - 连接位置
+  connectStandard:
+    - 连接件标准
+  connectNorm:
+    - 规格
+  connectMaterial:
+    - 材料
+  ljValue:
+    - 力矩要求值
+  ljActual:
+    - 力施加值
+  fsFs:
+    - 防松方式
+  fsDate:
+    - 防松日期
+  checkName:
+    - 检验点名称
+  checkType:
+    - 检验点类别
+  checkProject:
+    - 检验项目
+  checkMethod:
+    - 检测方法
+    - 对检验的要求
+  checkRule:
+    - 判定准则
+  checkResult:
+    - 检验结果
+    - 符合性
+  checkConclusion:
+    - 检验结论
+  checkBaogao:
+    - 报告或过程质量记录名称编号
+  sxjlPart:
+    - 部位
+  sxjlDate:
+    - 记录日期
+  sxjlName:
+    - 声像记录名称
+  sxjlCode:
+    - 声像记录编号
+  dywGxmc:
+    - 多余物敏感工序名称
+    - 工序名称/环节
+  dywSjyq:
+    - 设计要求
+  dywGyyq:
+    - 工艺要求
+  dywCzyq:
+    - 操作要求
+  dywKnzl:
+    - 多余物可能种类
+  dywPzyq:
+    - 拍照记录要求
+  dywJcff:
+    - 拍照记录要求
+  jxyZyfl:
+    - 专业分类
+  jxyContent:
+    - 禁（限）用内容
+  jxyReason:
+    - 禁限用原因
+  jxyLevel:
+    - 分级
+  jxyAffect:
+    - 对产品质量的影响
+  jxyCuoshi:
+    - 保证产品质量所采取的措施
+  jxyXinzeng:
+    - 是否是新增禁限项目
+  jxyXinzengReason:
+    - 新增原因
+  jxyState:
+    - 验证或评审情况
+    - 工艺设计验证情况
+  gjtxDesign:
+    - 设计/工艺关键特性名称
+    - 产品设计关键特性名称
+    - 关键或重要特性
+    - 工艺关键特性名称
+  gjtxProduct:
+    - 过程控制关键特性
+  gjtxProductRange:
+    - 过程拉制关键特性数值
+    - 指标数值（范围）
+    - 工艺关键特性数值（范围）
+  gjtxZbgl:
+    - 指标量纲
+  gjtxMethod:
+    - 确定为过程控制关键特性的方法
+  gjtxKzcs:
+    - 具体控制措施
+    - 主要控制内容和措施
+  gjtxJyff:
+    - 检验方法
+  partCode:
+    - 部组件代号
+    - 关键件、重要件图代号
+  partName:
+    - 部组件名称
+    - 关键件、重要件名称
+    - 主要部（组）件名称
+  function:
+    - 功能
+  partGzms:
+    - 故障模式
+  partFfcs:
+    - 风险控制和防范措施
+  cppsContent:
+    - 评审内容
+  cppsDbsx:
+    - 待办事项内容
+  cppsProduct:
+    - 涉及的产品
+  cppsUnit:
+    - 涉及的单位
+  modelName:
+    - 型号名称
+  modelType:
+    - 型号类型
+  productState:
+    - 产品研制阶段
+  problemFxjd:
+    - 问题发现阶段
+  problemCsjd:
+    - 问题产生阶段
+  problemName:
+    - 质量问题名称
+  problemUnit:
+    - 责任单位
+  problemContent:
+    - 问题概述
+  problemYyfx:
+    - 定位及原因分析
+  problemJzcs:
+    - 纠正措施
+  problemLscs:
+    - 管理原因分析和落实措施
+  belongTo:
+    - 所属分系统
+  problemGuiling:
+    - 是否归零
+  problemJyfs:
+    - 举一反三情况
+  createDate:
+    - 创建时间
+  modifyDate:
+    - 修改时间
+  expect:
+    - 要求值
+    - 对产品生产实现的要求
+  recordDate:
+    - 记录时间
+  qdpName:
+    - 数据包清单名称
+  qdpMark:
+    - 数据标签
+
+pdm-design:
+  productCode:
+    - 产品代号
+  productName:
+    - 产品名称
+  productIndex:
+    - 产品编号
+  remark:
+    - 备注
+  editUnit:
+    - 编制部门
+  cmatNumber:
+    - 材料编号
+  cmatDown:
+    - 材料标准
+  cmatCode:
+    - 材料代码
+  cmatSupplyStatus:
+    - 材料供应状态
+  cmatUp:
+    - 材料规格
+  cmatTechStatus:
+    - 材料规格技术状态
+  cmatSpec:
+    - 材料规格精度
+  cmatCondition:
+    - 材料技术条件
+  cmat:
+    - 材料名称
+  cmatMarknumber:
+    - 材料牌号
+  cmatQualityLevel:
+    - 材料质量等级
+  setmark:
+    - 成套件标识
+  versionState:
+    - 大版本生命周期状态
+  phaseNow:
+    - 当前阶段
+  keyComponent:
+    - 关重件标识
+  ctype:
+    - 零部件类别
+  secret:
+    - 密级
+  matchUnit:
+    - 配套单位
+  designUnit:
+    - 设计单位
+  achiving:
+    - 是否归档
+  model:
+    - 所属型号
+  cindex:
+    - 图号
+  modelSpec:
+    - 型号规格
+  creator:
+    - 创建者
+  modifier:
+    - 修改者
+  version:
+    - 版本
+  revision:
+    - 修订版本
+  signHuiqian:
+    - 会签信息
+  createDate:
+    - 创建时间
+  modifyDate:
+    - 修改时间
+  bomType:
+    - BOM类型
+  viewName:
+    - 视图
+  coverVersion:
+    - 文档版本
+  docType:
+    - 文档类型
+  profession:
+    - 专业
+  department:
+    - 部门
+  designCode:
+    - 设计编码
+  frame:
+    - 图幅
+  modelIndex:
+    - 型号代号
+  standard:
+    - 标准号
