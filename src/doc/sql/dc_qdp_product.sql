@@ -1,0 +1,156 @@
+CREATE TABLE "shucai"."dc_qdp_product"
+(
+    "id"                        int GENERATED ALWAYS AS IDENTITY,
+    "product_code"              text COLLATE "pg_catalog"."default",
+    "product_name"              text COLLATE "pg_catalog"."default",
+    "product_index"             text COLLATE "pg_catalog"."default",
+    "work_state"                text COLLATE "pg_catalog"."default",
+    "test_item"                 text COLLATE "pg_catalog"."default",
+    "test_data"                 text COLLATE "pg_catalog"."default",
+    "success_max"               text COLLATE "pg_catalog"."default",
+    "success_min"               text COLLATE "pg_catalog"."default",
+    "result_state"              text COLLATE "pg_catalog"."default",
+    "change_type"               text COLLATE "pg_catalog"."default",
+    "change_content"            text COLLATE "pg_catalog"."default",
+    "excute_state"              text COLLATE "pg_catalog"."default",
+    "check_person"              text COLLATE "pg_catalog"."default",
+    "remark"                    text COLLATE "pg_catalog"."default",
+
+    "material_name_design"      text COLLATE "pg_catalog"."default",
+    "material_model_design"     text COLLATE "pg_catalog"."default",
+    "material_name_actual"      text COLLATE "pg_catalog"."default",
+    "material_model_actual"     text COLLATE "pg_catalog"."default",
+
+    "replace_material_name"     text COLLATE "pg_catalog"."default",
+    "replace_reason"            text COLLATE "pg_catalog"."default",
+    "replace_paihao"            text COLLATE "pg_catalog"."default",
+    "approver"                  text COLLATE "pg_catalog"."default",
+
+    "outsourced_unit"           text COLLATE "pg_catalog"."default",
+    "quality_document"          text COLLATE "pg_catalog"."default",
+    "outsourced_product"        text COLLATE "pg_catalog"."default",
+    "outsourced_product_amount" text COLLATE "pg_catalog"."default",
+
+    "qualified_state"           text COLLATE "pg_catalog"."default",
+    "quality_result"            text COLLATE "pg_catalog"."default",
+    "produce_date"              text COLLATE "pg_catalog"."default",
+    "service_life"              text COLLATE "pg_catalog"."default",
+
+    "jsyq"                      text COLLATE "pg_catalog"."default",
+    "plcc_describe"             text COLLATE "pg_catalog"."default",
+    "plcc_reason"               text COLLATE "pg_catalog"."default",
+    "plcc_code"                 text COLLATE "pg_catalog"."default",
+    "reason_type"               text COLLATE "pg_catalog"."default",
+    "source_system"             text COLLATE "pg_catalog"."default",
+
+    "gjxn_name"                 text COLLATE "pg_catalog"."default",
+    "gjxn_expect"               text COLLATE "pg_catalog"."default",
+    "gjxn_actual"               text COLLATE "pg_catalog"."default",
+
+    "hf_level"                  text COLLATE "pg_catalog"."default",
+    "hf_amount"                 text COLLATE "pg_catalog"."default",
+    "excute_standard"           text COLLATE "pg_catalog"."default",
+    "x_check_state"             text COLLATE "pg_catalog"."default",
+    "qxcc_handdle"              text COLLATE "pg_catalog"."default",
+    "uncheck_part"              text COLLATE "pg_catalog"."default",
+    "pzsy"                      text COLLATE "pg_catalog"."default",
+
+    "hf_code"                   text COLLATE "pg_catalog"."default",
+    "hf_type"                   text COLLATE "pg_catalog"."default",
+
+    "sxjcbg_code"               text COLLATE "pg_catalog"."default",
+    "ll_value"                  text COLLATE "pg_catalog"."default",
+    "ll_actual"                 text COLLATE "pg_catalog"."default",
+    "ll_check_code"             text COLLATE "pg_catalog"."default",
+
+    "bh_state"                  text COLLATE "pg_catalog"."default",
+    "gx_code"                   text COLLATE "pg_catalog"."default",
+
+    "connect_site"              text COLLATE "pg_catalog"."default",
+    "connect_standard"          text COLLATE "pg_catalog"."default",
+    "connect_norm"              text COLLATE "pg_catalog"."default",
+    "connect_material"          text COLLATE "pg_catalog"."default",
+
+    "lj_value"                  text COLLATE "pg_catalog"."default",
+    "lj_actual"                 text COLLATE "pg_catalog"."default",
+
+    "fs_fs"                     text COLLATE "pg_catalog"."default",
+    "fs_date"                   text COLLATE "pg_catalog"."default",
+
+    "check_name"                text COLLATE "pg_catalog"."default",
+    "check_type"                text COLLATE "pg_catalog"."default",
+    "check_project"             text COLLATE "pg_catalog"."default",
+    "check_method"              text COLLATE "pg_catalog"."default",
+    "check_rule"                text COLLATE "pg_catalog"."default",
+    "check_result"              text COLLATE "pg_catalog"."default",
+    "check_conclusion"          text COLLATE "pg_catalog"."default",
+    "check_baogao"              text COLLATE "pg_catalog"."default",
+
+    "sxjl_part"                 text COLLATE "pg_catalog"."default",
+    "sxjl_date"                 text COLLATE "pg_catalog"."default",
+    "sxjl_name"                 text COLLATE "pg_catalog"."default",
+    "sxjl_code"                 text COLLATE "pg_catalog"."default",
+
+    "dyw_gxmc"                  text COLLATE "pg_catalog"."default",
+    "dyw_sjyq"                  text COLLATE "pg_catalog"."default",
+    "dyw_gyyq"                  text COLLATE "pg_catalog"."default",
+    "dyw_czyq"                  text COLLATE "pg_catalog"."default",
+    "dyw_knzl"                  text COLLATE "pg_catalog"."default",
+    "dyw_pzyq"                  text COLLATE "pg_catalog"."default",
+    "dyw_jcff"                  text COLLATE "pg_catalog"."default",
+
+    "jxy_zyfl"                  text COLLATE "pg_catalog"."default",
+    "jxy_content"               text COLLATE "pg_catalog"."default",
+    "jxy_reason"                text COLLATE "pg_catalog"."default",
+    "jxy_level"                 text COLLATE "pg_catalog"."default",
+    "jxy_affect"                text COLLATE "pg_catalog"."default",
+    "jxy_cuoshi"                text COLLATE "pg_catalog"."default",
+    "jxy_xinzeng"               text COLLATE "pg_catalog"."default",
+    "jxy_xinzeng_reason"        text COLLATE "pg_catalog"."default",
+    "jxy_state"                 text COLLATE "pg_catalog"."default",
+
+    "gjtx_design"               text COLLATE "pg_catalog"."default",
+    "gjtx_product"              text COLLATE "pg_catalog"."default",
+    "gjtx_product_range"        text COLLATE "pg_catalog"."default",
+    "gjtx_zbgl"                 text COLLATE "pg_catalog"."default",
+    "gjtx_method"               text COLLATE "pg_catalog"."default",
+    "gjtx_kzcs"                 text COLLATE "pg_catalog"."default",
+    "gjtx_jyff"                 text COLLATE "pg_catalog"."default",
+
+    "part_code"                 text COLLATE "pg_catalog"."default",
+    "part_name"                 text COLLATE "pg_catalog"."default",
+    "function"                  text COLLATE "pg_catalog"."default",
+    "part_gzms"                 text COLLATE "pg_catalog"."default",
+    "part_ffcs"                 text COLLATE "pg_catalog"."default",
+
+    "cpps_content"              text COLLATE "pg_catalog"."default",
+    "cpps_dbsx"                 text COLLATE "pg_catalog"."default",
+    "cpps_product"              text COLLATE "pg_catalog"."default",
+    "cpps_unit"                 text COLLATE "pg_catalog"."default",
+
+    "model_name"                text COLLATE "pg_catalog"."default",
+    "model_type"                text COLLATE "pg_catalog"."default",
+    "product_state"             text COLLATE "pg_catalog"."default",
+
+    "problem_fxjd"              text COLLATE "pg_catalog"."default",
+    "problem_csjd"              text COLLATE "pg_catalog"."default",
+    "problem_name"              text COLLATE "pg_catalog"."default",
+    "problem_unit"              text COLLATE "pg_catalog"."default",
+    "problem_content"           text COLLATE "pg_catalog"."default",
+    "problem_yyfx"              text COLLATE "pg_catalog"."default",
+    "problem_jzcs"              text COLLATE "pg_catalog"."default",
+    "problem_lscs"              text COLLATE "pg_catalog"."default",
+
+    "belong_to"                 text COLLATE "pg_catalog"."default",
+    "problem_guiling"           text COLLATE "pg_catalog"."default",
+
+    "create_data"               timestamp(0),
+    "modify_date"               timestamp(0),
+    "expect"                    text COLLATE "pg_catalog"."default",
+    "record_date"               timestamp(0),
+
+    "qbd_name"                  text COLLATE "pg_catalog"."default",
+    "qbd_mark"                  text COLLATE "pg_catalog"."default",
+
+    CONSTRAINT "dc_qdp_product_pkey" PRIMARY KEY ("id")
+);
